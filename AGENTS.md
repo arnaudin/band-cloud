@@ -15,4 +15,4 @@ If you have access to Ryan's private context repo (`arnaudin/context`, on his Ma
 
 ## Before you finish
 
-If you learned something the next agent needs, update `projects/band-cloud.md` in the context repo too, in its own pull request.
+If you learned something the next agent needs, update `projects/band-cloud.md` in the context repo too. Commit it straight to `main` there and push; no branch or pull request needed.
